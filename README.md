@@ -4,13 +4,11 @@
 Expense Tracker is a mobile application built using React Native that helps users manage and monitor their daily expenses. It allows users to add, edit, and delete expenses, organize transactions, and keep track of their spending.
 
 ## Features
-- Add new expenses with title, amount, date, and category.
-- Edit existing expenses.
-- Delete expenses.
-- View recent expenses.
-- View all expenses.
-- Filter expenses based on different time periods.
-- User-friendly interface for managing daily transactions.
+- Add, edit, and delete expenses
+- View recent expenses and all expenses
+- Navigate between screens
+- Manage component-level and app-wide expense state
+- Send and retrieve expense data using HTTP requests (if implemented)
 
 ## Technologies Used
 - React Native
@@ -19,6 +17,8 @@ Expense Tracker is a mobile application built using React Native that helps user
 - React Navigation
 - React Native Components
 - Date Handling
+- Expo
+- Firebase Realtime Database REST API
 
 ## Project Structure
 - `components/` – Reusable UI components.
@@ -42,6 +42,3 @@ npx expo start
 
 ## Purpose
 This project demonstrates mobile application development using React Native, including component-based architecture, state management, navigation, user input handling, and expense management.
-
-## Author
-Dashwitha
